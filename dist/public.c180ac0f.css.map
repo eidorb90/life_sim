@@ -1,0 +1,1 @@
+{"mappings":"AAAA;;;;;AAIA","sources":["public/styles.css"],"sourcesContent":["body{\n    margin: 0;\n    background: rgb(0, 0, 0)\n}\n#simCanvas {\n    margin: 0;\n    background-color: rgba(38, 35, 35, 0.734);\n}"],"names":[],"version":3,"file":"public.c180ac0f.css.map","sourceRoot":"/__parcel_source_root/"}
